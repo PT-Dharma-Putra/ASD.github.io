@@ -134,6 +134,7 @@ export const translations = {
     "footer.callUs": "Call Us",
     "footer.emailUs": "Email Us",
     "footer.copyright": "© 2026 ABHIJATI SAHAR DHARMA. ALL RIGHTS RESERVED.",
+    "footer.memberOf": "Member of",
     "footer.tagline": "Crafting Professional Environments",
 
     // Video Section
@@ -425,6 +426,7 @@ In the living room area, a soft color palette blends harmoniously with contempor
     "footer.callUs": "Telepon Kami",
     "footer.emailUs": "Email Kami",
     "footer.copyright": "© 2026 ABHIJATI SAHAR DHARMA. HAK CIPTA DILINDUNGI.",
+    "footer.memberOf": "Member of",
     "footer.tagline": "Mewujudkan Ruang Profesional Berkualitas",
 
     // Video Section
